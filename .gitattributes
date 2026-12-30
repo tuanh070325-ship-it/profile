@@ -1,0 +1,3 @@
+# Preserve upstream formatting in bundled third-party files.
+portfolio/vendor/** -whitespace linguist-vendored
+portfolio/assets/fonts/*-OFL.txt -whitespace

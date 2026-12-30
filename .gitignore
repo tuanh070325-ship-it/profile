@@ -1,0 +1,17 @@
+generated/
+__pycache__/
+.env
+.env.*
+.DS_Store
+
+# Local workspace materials and generated previews
+/.playwright-mcp/
+/examples/
+/mrp_images.py
+/tests/
+/output/
+/portfolio/demo/
+/dist/
+/node_modules/
+/playwright-report/
+/test-results/

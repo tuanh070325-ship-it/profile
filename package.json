@@ -1,0 +1,15 @@
+{
+  "name": "phaple-profile",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "python3 -m http.server 8766 --bind 127.0.0.1 --directory portfolio",
+    "lint": "node --check portfolio/deck.js && node --check portfolio/twin.js",
+    "build": "python3 scripts/build.py",
+    "test": "playwright test",
+    "check": "npm run lint && npm run build && npm test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.58.2"
+  }
+}
