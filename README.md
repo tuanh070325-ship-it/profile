@@ -6,7 +6,7 @@ Hà Nội, Vietnam
 
 I build full-stack web products and integrate AI into practical workflows, from retrieval-augmented chatbots to n8n automation and production deployment.
 
-[Portfolio URL](https://tuanh070325-ship-it.github.io/profile/) · [LinkedIn](https://www.linkedin.com/in/ph%C3%A1p-l%C3%AA-v%C4%83n-302994412/) · [Email](mailto:phap.lv1106@gmail.com)
+[Vercel](https://profile-tuanh070325.vercel.app/) · [GitHub Pages](https://tuanh070325-ship-it.github.io/profile/) · [LinkedIn](https://www.linkedin.com/in/ph%C3%A1p-l%C3%AA-v%C4%83n-302994412/) · [Email](mailto:phap.lv1106@gmail.com)
 
 ![PhapLe portfolio demo showing the interactive 3D portrait, technical skills, AI thực chiến 2026, and the light theme](docs/media/portfolio-preview.gif)
 
